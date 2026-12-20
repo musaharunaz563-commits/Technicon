@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Neulis Alt (add the .woff2 files to /public/fonts) */
+@font-face { font-family: "Neulis Alt"; font-weight: 400; src: url("/fonts/NeulisAlt-Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Neulis Alt"; font-weight: 500; src: url("/fonts/NeulisAlt-Medium.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Neulis Alt"; font-weight: 600; src: url("/fonts/NeulisAlt-SemiBold.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Neulis Alt"; font-weight: 700; src: url("/fonts/NeulisAlt-Bold.woff2") format("woff2"); font-display: swap; }
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-surface font-sans text-ink; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
