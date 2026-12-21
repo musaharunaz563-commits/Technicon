@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import img from "../assets/tweezers.png"
 import { useNavigate, Link } from 'react-router-dom'
-
+import { AiOutlineHome } from "react-icons/ai";
 function Signup() {
   const navigate = useNavigate()
 
@@ -204,13 +204,17 @@ function Signup() {
               {loading ? 'Creating account...' : 'Sign up'}
             </button>
           </form>
-
+          <div className='mt-6 flex justify-between  items-baseline gap-2 '>
           <p className='text-gray-600 text-sm sm:text-base mt-6'>
             Already have an account?{' '}
             <Link to='/login' className='text-blue-500 hover:underline'>
               Login here
             </Link>
           </p>
+          <br /><br />
+          <p className='text-blue-800 text-center hover:text-blue-600 text-[18px] hover:underline'>
+            <Link to='/'><AiOutlineHome /></Link>
+          </p></div>
         </div>
       </div>
 
