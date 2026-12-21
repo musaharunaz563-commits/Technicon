@@ -6,6 +6,7 @@ import Home from "./pages/Home.jsx";
 import Signup from "./pages/Signup.jsx";
 import Login from "./pages/login.jsx";
 import About from "./pages/auth/About.jsx";
+import Forgotpassword from "./pages/auth/Forgotpassword.jsx";
 export default function App() {
   return (
     <Routes>
@@ -15,6 +16,7 @@ export default function App() {
         <Route path='/login' element={<Login/>} />
         <Route path="/signup" element={<Signup/>} />
         <Route path="/about" element={<About/>} />
+        <Route path="/forgot-password" element={<Forgotpassword/>} />
     </Routes>
   );
 }

@@ -105,7 +105,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/60 py-6 text-center text-xl font-medium">
-        © Copyright 2020 Technicon all right reserved
+        © Copyright 2026 Technicon all right reserved
       </div>
     </footer>
   );

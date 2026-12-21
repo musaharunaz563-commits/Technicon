@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Technicon Web
 
 React + Vite + Tailwind CSS v3 + react-router-dom + react-icons, built from the Figma file
@@ -28,3 +29,7 @@ signup, login, quotation (+ confirm, found), dashboard, orders, payments, invoic
 account, create-order, terms, privacy. Unknown paths show the 404 page.
 Home buttons "See more reviews" and "Post a reviews" point at `/reviews` and `/reviews/new`,
 which are not in the Figma file yet and currently land on 404.
+=======
+# Technicon
+The website is a modern and professional gadget repair platform that connects customers with expert technicians, offering repair requests, quotations, and convenient access to reliable device repair services.
+>>>>>>> 3a85b53004464294fbd3d9bbb29361a1fe8f1ad4
