@@ -5,11 +5,27 @@ import Testimonials from "../components/Testimonials.jsx";
 import Faq from "../components/Faq.jsx";
 import handimg from "../assets/hands-gloves-.png";
 import technician from "../assets/technician.png";
+import png1 from "../assets/pro1 1.png";
+import png2 from "../assets/pro2 1.png";
+import png3 from "../assets/pro4 1.png";
+
+
+import hp from "../assets/brands/HP - jpeg.png";
+import apple from "../assets/brands/Apple svg.png";
+import lenovo from "../assets/brands/g23944.png";
+import samsung from "../assets/brands/svg_1.png"
+import infinix from "../assets/brands/Infinix Mobility - png.png"
+import nokia from "../assets/brands/Nokia svg.png"
+
+
+import first from "../assets/homeimg/1.png";
+import second from "../assets/homeimg/2.png";
+import third from "../assets/homeimg/3.png";
 
 const services = [
-  { img: "src/assets/pro1 1.png", imgClass: "h-32 w-52", text: ["Android & IOS mobile", "smartphones & accessories"] },
-  { img: "src/assets/PRO2 1.png", imgClass: "h-40 w-44", text: ["All brands of Tablet", "and accessories"] },
-  { img: "src/assets/PRO4 1.png", imgClass: "h-40 w-44", text: ["All brands of Laptop", "and accessories"] },
+  { img: png1, imgClass: "h-32 w-52", text: ["Android & IOS mobile", "smartphones & accessories"] },
+  { img: png2, imgClass: "h-40 w-44", text: ["All brands of Tablet", "and accessories"] },
+  { img: png3, imgClass: "h-40 w-44", text: ["All brands of Laptop", "and accessories"] },
 ];
 
 const steps = [
@@ -39,12 +55,12 @@ const steps = [
 const advantages = ["Stress free", "Instalment payment", "Tracking system", "Best price", "Reliable service"];
 
 const brands = [
-  { name: "HP", src: "src/assets/brands/HP - jpeg.png", cls: "h-14" },
-  { name: "Apple", src: "src/assets/brands/Apple svg.png", cls: "h-16" },
-  { name: "Lenovo", src: "src/assets/brands/g23944.png", cls: "h-10" },
-  { name: "Samsung", src: "src/assets/brands/svg_1.png", cls: "h-10" },
-  { name: "Infinix", src: "src/assets/brands/Infinix Mobility - png.png", cls: "h-14" },
-  { name: "Nokia", src: "src/assets/brands/Nokia svg.png", cls: "h-12" },
+  { name: "HP", src: hp, cls: "h-14" },
+  { name: "Apple", src: apple, cls: "h-16" },
+  { name: "Lenovo", src: lenovo, cls: "h-10" },
+  { name: "Samsung", src: samsung, cls: "h-10" },
+  { name: "Infinix", src: infinix, cls: "h-14" },
+  { name: "Nokia", src: nokia, cls: "h-12" },
 ];
 
 const stats = [
@@ -54,9 +70,9 @@ const stats = [
 ];
 
 const posts = [
-  { title: "Recommended Processor Option: Intel Microprocessor", img: "src/assets/homeimg/1.png" },
-  { title: "Let’s Clear the Confusion Series: SSDs and HDDs", img: "src/assets/homeimg/2.png" },
-  { title: "Let’s Clear the Confusion Series: CD-ROM vs DVD-ROM", img: "src/assets/homeimg/3.png" },
+  { title: "Recommended Processor Option: Intel Microprocessor", img: first },
+  { title: "Let’s Clear the Confusion Series: SSDs and HDDs", img: second },
+  { title: "Let’s Clear the Confusion Series: CD-ROM vs DVD-ROM", img: third },
 ];
 
 const container = "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8";

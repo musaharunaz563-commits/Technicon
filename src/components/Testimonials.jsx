@@ -1,19 +1,20 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FaArrowLeft, FaArrowRight, FaStar } from "react-icons/fa";
-
+import bro from "../assets/Ellipse 44.png"
+import sis from "../assets/Ellipse 45.png"
 const reviews = [
   {
     name: "Idris Ajibade",
     role: "Students",
     text: "Technicon makes life esier, Picking up my gadgets for repairs and fixing it the shortest time possible.",
-    img: "src/assets/Ellipse 44.png",
+    img: bro,
   },
   {
     name: "Fadugbagbe Boluwatife",
     role: "Product manager",
     text: "I recently got my laptop fixed with Techbnicon and it was super fast and effiecient. I didnt Have to leave the comfort of my home.",
-    img: "src/assets/Ellipse 45.png",
+    img: sis,
   },
 ];
 
