@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn } from "react-icons/fa";
-import logo from "../assets/Technicon blue.png"
+import logo from "../assets/Technicon blue.png";
+
 const company = [
   { label: "About", to: "/about" },
   { label: "FAQs", to: "/faqs" },
@@ -16,6 +17,8 @@ const socials = [
   { Icon: FaLinkedinIn, label: "LinkedIn", href: "#" },
 ];
 
+const heading = "text-lg font-semibold";
+
 export default function Footer() {
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
@@ -29,14 +32,14 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-primary text-white">
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-6 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-12">
+    <footer className="bg-blue-800 text-white">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div>
-          <img src={logo} alt="Technicon" className="h-[94px] w-[157px] object-contain" />
-          <p className="mt-6 text-xl font-medium">Follow us</p>
+          <img src={logo} alt="Technicon" className="h-20 w-36 object-contain" />
+          <p className="mt-4 font-semibold">Follow us</p>
           <div className="mt-3 flex gap-4">
             {socials.map(({ Icon, label, href }) => (
-              <a key={label} href={href} aria-label={label} className="hover:opacity-80">
+              <a key={label} href={href} aria-label={label} className="hover:text-blue-200">
                 <Icon size={20} />
               </a>
             ))}
@@ -44,11 +47,11 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-2xl font-semibold">Company</h3>
-          <ul className="mt-3">
+          <h3 className={heading}>Company</h3>
+          <ul className="mt-4 space-y-2">
             {company.map((l) => (
               <li key={l.label}>
-                <Link to={l.to} className="block py-1 text-xl tracking-[0.15px] hover:underline">
+                <Link to={l.to} className="hover:underline">
                   {l.label}
                 </Link>
               </li>
@@ -57,26 +60,24 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="text-2xl font-bold tracking-[0.15px]">Services</h3>
-          <ul className="mt-3">
+          <h3 className={heading}>Services</h3>
+          <ul className="mt-4 space-y-2">
             {services.map((s) => (
-              <li key={s} className="py-1 text-xl tracking-[0.15px]">
-                {s}
-              </li>
+              <li key={s}>{s}</li>
             ))}
           </ul>
-          <span className="mt-1 inline-block rounded-[2px] bg-white px-2.5 py-1 text-xs tracking-[0.15px] text-accent-4">
+          <span className="mt-3 inline-block rounded bg-white px-2 py-1 text-xs font-medium text-blue-800">
             Cooming soon
           </span>
         </div>
 
         <div>
-          <h3 className="text-2xl font-bold tracking-[0.15px]">Contact</h3>
-          <address className="mt-3 not-italic">
-            <p className="py-1">Address: No 35B, st Mattias Junction, Orogun, Ibadan</p>
-            <p className="py-1">Phone: 08099922554</p>
+          <h3 className={heading}>Contact</h3>
+          <address className="mt-4 space-y-2 not-italic">
+            <p>Address: No 35B, st Mattias Junction, Orogun, Ibadan</p>
+            <p>Phone: 08099922554</p>
           </address>
-          <form onSubmit={onSubmit} className="mt-4 flex h-[42px] items-center rounded-[5px] bg-white p-1">
+          <form onSubmit={onSubmit} className="mt-4 flex gap-2">
             <label htmlFor="subscribe-email" className="sr-only">
               Email address
             </label>
@@ -87,11 +88,11 @@ export default function Footer() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="Enter Email"
-              className="min-w-0 flex-1 bg-transparent px-3 text-xs text-ink placeholder:text-ink-3 focus:outline-none"
+              className="min-w-0 flex-1 rounded-lg bg-white px-3 py-2 text-sm text-gray-900 placeholder:text-gray-400"
             />
             <button
               type="submit"
-              className="h-[34px] rounded-[4px] bg-primary px-5 text-sm font-bold text-white hover:bg-primary-2"
+              className="rounded-lg border border-white px-4 py-2 text-sm font-semibold hover:bg-blue-700"
             >
               Subscribe
             </button>
@@ -104,7 +105,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/60 py-6 text-center text-xl font-medium">
+      <div className="border-t border-blue-700 py-6 text-center text-sm">
         © Copyright 2026 Technicon all right reserved
       </div>
     </footer>
